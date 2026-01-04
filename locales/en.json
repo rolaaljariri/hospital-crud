@@ -1,0 +1,10 @@
+{
+  "auth": {
+    "userNotFound": "User not found",
+    "unauthorized": "Unauthorized: No token provided",
+    "invalidToken": "Unauthorized: Invalid token",
+    "loginSuccess": "Login successful",
+    "registrationSuccess": "User registered successfully",
+    "registrationFailed": "User Already registered"
+  }
+}
