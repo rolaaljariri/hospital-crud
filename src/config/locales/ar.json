@@ -5,7 +5,8 @@
     "invalidToken": "غير مصرح: الرمز غير صالح",
     "loginSuccess": "تم تسجيل الدخول بنجاح",
     "registrationSuccess": "تم تسجيل المستخدم بنجاح",
-    "registrationFailed":  "المستخدم موجود مسبقا"
+    "UserAlreadyExists":  "المستخدم موجود مسبقا",
+    "registrationFailed":"فشل التسجيل"
   
 }
 }

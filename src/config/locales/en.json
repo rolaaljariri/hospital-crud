@@ -5,6 +5,8 @@
     "invalidToken": "Unauthorized: Invalid token",
     "loginSuccess": "Login successful",
     "registrationSuccess": "User registered successfully",
-    "registrationFailed": "User Already registered"
+    "UserAlreadyExists": "User Already registered",
+    "registrationFailed":"registration Failed"
+  
   }
 }
